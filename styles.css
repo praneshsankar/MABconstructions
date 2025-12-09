@@ -578,6 +578,11 @@ section {
         display: flex;
     }
 
+    /* Mobile browsers ignore fixed backgrounds; keep the hero image visible */
+    .hero {
+        background-attachment: scroll;
+    }
+
     .nav-menu {
         position: fixed;
         left: -100%;
